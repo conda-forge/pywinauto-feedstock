@@ -6,11 +6,11 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: 94d710bfa796df245250f952ffa65d97233d9807bcd42e052b71b81af469b6de
 
 build:
-  number: 1
+  number: 2
   skip: true  # [osx]
   script: "{{ PYTHON }} -m pip install . -vv"
 
